@@ -40,7 +40,7 @@ _lancer le playbook mise_a_jour_
 ```sh
 pod@podvm:~/playbook-ansible-pod$ ansible-playbook mise_a_jour_pod.yml --ask-sudo-pass
 ```
-### Réinitialisater l'installation de la configuration du projet en cas de problème
+### Réinitialisation l'installation de la configuration du projet en cas de problème
 _lancer le playbook reinitialisation_installation_
 ```sh
 pod@podvm:~/playbook-ansible-pod$ ansible-playbook reinitialisation_installation.yml --ask-sudo-pass
