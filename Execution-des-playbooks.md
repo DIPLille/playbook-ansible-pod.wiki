@@ -11,7 +11,7 @@ semm@podvm:$ sudo vim /etc/apt/source.list.d
 semm@podvm:$ sudo apt-get update
 semm@podvm:$ sudo apt-get install ansible
 ```
-Configuration en local
+_Configuration en local_
 Création et ajout de la ligne "localhost ansible_connection=local" dans le fichier /etc/ansible/hosts
 ```sh
 semm@podvm:$ sudo vim /etc/ansible/hosts
